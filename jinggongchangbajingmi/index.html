@@ -1,0 +1,896 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精工厂_精密零部件加工_智能制造工厂</title>
+<meta name="description" content="精工厂专注精密零部件加工与智能制造，提供CNC加工、模具制造、装配检测一站式服务，以数字化产线与严苛质控打造可靠工业交付。">
+<meta name="keywords" content="精工厂,精密零部件加工,智能制造工厂,CNC加工,模具制造">
+<link rel="canonical" href="https://www.jinggongchang.example.com/">
+<meta property="og:title" content="精工厂_精密零部件加工_智能制造工厂">
+<meta property="og:description" content="精工厂专注精密零部件加工与智能制造，提供CNC加工、模具制造、装配检测一站式服务。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "精工厂",
+  "url": "https://www.jinggongchang.example.com/",
+  "description": "精工厂是一家专注精密零部件加工与智能制造的现代化工厂，提供CNC加工、模具制造与装配检测服务。",
+  "foundingDate": "2011",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressRegion": "江苏",
+    "addressLocality": "苏州",
+    "streetAddress": "工业园区精工大道88号"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-888-2026",
+    "contactType": "customer service"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "精工厂官网",
+  "url": "https://www.jinggongchang.example.com/"
+}
+</script>
+<style>
+  :root{
+    --brand:#0f4c81;
+    --brand-2:#1f7a8c;
+    --accent:#e07a5f;
+    --accent-soft:#f6d8c9;
+    --ink:#12263a;
+    --ink-2:#3f5468;
+    --line:#d9e2ea;
+    --bg:#f2f6f9;
+    --card:#ffffff;
+    --ok:#2a9d8f;
+    --radius:14px;
+    --shadow:0 8px 24px rgba(15,76,129,.10);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover{color:var(--brand-2)}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+  .wrap{width:min(1160px,92vw);margin:0 auto}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;padding:.6rem 1rem;z-index:99}
+  .skip:focus{left:1rem;top:1rem}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.3rem;color:var(--brand);letter-spacing:.02em}
+  .logo .mark{
+    width:34px;height:34px;border-radius:9px;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900;
+    box-shadow:0 4px 10px rgba(15,76,129,.28);
+  }
+  nav.main ul{display:flex;gap:1.35rem;list-style:none;margin:0;padding:0}
+  nav.main a{color:var(--ink-2);font-weight:600;padding:.35rem 0;border-bottom:2px solid transparent}
+  nav.main a:hover,nav.main a:focus{border-bottom-color:var(--accent);color:var(--brand)}
+  .nav-tools{display:flex;align-items:center;gap:.6rem}
+  .btn{
+    border:0;cursor:pointer;font:inherit;font-weight:600;
+    padding:.55rem 1rem;border-radius:999px;transition:.2s ease;
+  }
+  .btn-primary{background:var(--brand);color:#fff}
+  .btn-primary:hover{background:var(--brand-2);transform:translateY(-1px)}
+  .btn-ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand)}
+  .btn-ghost:hover{background:var(--brand);color:#fff}
+  .hamb{display:none;background:none;border:1.5px solid var(--line);border-radius:10px;padding:.4rem .6rem;cursor:pointer;font-size:1.2rem;color:var(--brand)}
+  .mobile-nav{display:none;border-top:1px solid var(--line);padding:.6rem 0 1rem}
+  .mobile-nav.open{display:block}
+  .mobile-nav ul{list-style:none;margin:0;padding:0;display:grid;gap:.15rem}
+  .mobile-nav a{display:block;padding:.65rem .4rem;border-radius:8px;color:var(--ink-2);font-weight:600}
+  .mobile-nav a:hover{background:var(--bg);color:var(--brand)}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(120deg,#0f4c81 0%,#1f7a8c 62%,#2a9d8f 100%);
+    color:#fff;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;
+    background:radial-gradient(circle,rgba(224,122,95,.55),transparent 68%);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:3.6rem 0 3.2rem;position:relative;z-index:1}
+  .hero h1{font-size:clamp(1.7rem,4vw,2.75rem);line-height:1.3;margin:0 0 .8rem;font-weight:900}
+  .hero p.lead{font-size:clamp(.98rem,1.6vw,1.12rem);color:#e6f0f6;margin:0 0 1.4rem}
+  .hero .tagline{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:.3rem .9rem;border-radius:999px;font-size:.82rem;letter-spacing:.08em;margin-bottom:1rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+  .hero-actions .btn-primary{background:var(--accent);color:#fff}
+  .hero-actions .btn-primary:hover{background:#c9654b}
+  .hero-actions .btn-ghost{border-color:rgba(255,255,255,.7);color:#fff}
+  .hero-actions .btn-ghost:hover{background:#fff;color:var(--brand)}
+  .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.8rem;max-width:430px}
+  .hero-stats div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.7rem .8rem}
+  .hero-stats b{display:block;font-size:1.35rem;line-height:1.2}
+  .hero-stats span{font-size:.78rem;color:#dbe9f1}
+  .hero-figure{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(4,30,54,.35)}
+  .hero-figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+  .hero-figure figcaption{position:absolute;left:12px;bottom:12px;background:rgba(9,38,64,.78);padding:.45rem .8rem;border-radius:999px;font-size:.76rem;color:#eaf3f8}
+
+  /* Section basics */
+  section{padding:3.4rem 0}
+  .sec-head{margin-bottom:1.9rem;max-width:760px}
+  .sec-head .eyebrow{color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase}
+  .sec-head h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:.3rem 0 .5rem;color:var(--brand);line-height:1.35}
+  .sec-head p{color:var(--ink-2);margin:0}
+  .alt{background:#fff}
+
+  /* Cards / grid */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.35rem;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(15,76,129,.16);border-color:#b9cfe0}
+  .card h3{margin:.2rem 0 .5rem;color:var(--brand);font-size:1.12rem}
+  .card p{margin:0;color:var(--ink-2);font-size:.95rem}
+  .icon-badge{
+    width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.3rem;
+    background:linear-gradient(135deg,var(--accent-soft),#fff0e9);color:var(--accent);margin-bottom:.7rem;
+    border:1px solid #f2c9b8;
+  }
+
+  /* Product cards with images */
+  .prod-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s}
+  .prod-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(15,76,129,.18)}
+  .prod-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .prod-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .prod-body h3{margin:0;color:var(--brand);font-size:1.08rem}
+  .prod-body p{margin:0;font-size:.92rem;color:var(--ink-2)}
+  .tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.6rem}
+  .tag{font-size:.74rem;background:var(--bg);color:var(--brand-2);border:1px solid var(--line);padding:.18rem .6rem;border-radius:999px}
+
+  /* Filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+  .chip{
+    border:1.5px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.4rem .95rem;border-radius:999px;font:inherit;font-size:.88rem;font-weight:600;cursor:pointer;transition:.18s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .search-box{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+  .search-box input{
+    flex:1 1 220px;padding:.65rem 1rem;border-radius:999px;border:1.5px solid var(--line);font:inherit;background:#fff;
+  }
+  .search-box input:focus{border-color:var(--brand-2)}
+  .search-box .btn-ghost{padding:.6rem 1.1rem}
+  .empty{display:none;padding:1rem;border:1px dashed var(--line);border-radius:12px;color:var(--ink-2);background:#fafcfe}
+
+  /* Process timeline */
+  .process{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;box-shadow:var(--shadow)}
+  .step::before{
+    counter-increment:step;content:counter(step,decimal-leading-zero);
+    position:absolute;top:-14px;left:16px;background:var(--brand);color:#fff;font-weight:800;font-size:.78rem;
+    padding:.2rem .55rem;border-radius:8px;letter-spacing:.05em;
+  }
+  .step h3{margin:.5rem 0 .4rem;font-size:1.02rem;color:var(--brand)}
+  .step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+  /* Stats band */
+  .band{background:linear-gradient(120deg,#12395c,#1f7a8c);color:#fff}
+  .band .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+  .band b{display:block;font-size:clamp(1.5rem,3.4vw,2.2rem);line-height:1.2}
+  .band span{color:#cfe2ec;font-size:.85rem}
+
+  /* News */
+  .news-list{display:grid;gap:1rem}
+  .news-item{display:grid;grid-template-columns:108px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;transition:.2s}
+  .news-item:hover{border-color:#b9cfe0;box-shadow:var(--shadow)}
+  .news-date{background:var(--bg);border-radius:10px;display:grid;place-items:center;color:var(--brand);font-weight:800;text-align:center;padding:.6rem;font-size:.85rem;line-height:1.4}
+  .news-item h3{margin:0 0 .3rem;font-size:1.03rem;color:var(--brand)}
+  .news-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+  /* Actions row (like/fav/share/copy) */
+  .actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+  .act{
+    display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1.5px solid var(--line);
+    color:var(--ink-2);padding:.45rem .95rem;border-radius:999px;font:inherit;font-size:.88rem;font-weight:600;cursor:pointer;transition:.18s;
+  }
+  .act:hover{border-color:var(--brand-2);color:var(--brand)}
+  .act.on{background:var(--accent-soft);border-color:var(--accent);color:#a8432b}
+
+  /* FAQ */
+  .faq{display:grid;gap:.7rem}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;color:var(--ink);
+    padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{color:var(--brand)}
+  .faq-q .ind{color:var(--accent);font-size:1.2rem;transition:transform .2s}
+  .faq-item.open .ind{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;color:var(--ink-2);font-size:.94rem}
+  .faq-a p{margin:0;padding:0 1.1rem 1.05rem}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.7rem 1.1rem;border-radius:10px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 10px 26px rgba(0,0,0,.3);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* Back to top */
+  .to-top{
+    position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.15rem;box-shadow:0 8px 20px rgba(15,76,129,.35);
+    opacity:0;pointer-events:none;transition:.25s;z-index:120;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{background:var(--brand-2)}
+
+  /* Footer */
+  footer.site{background:#0c2a44;color:#c7d8e4;padding:2.8rem 0 1.4rem;margin-top:1rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem}
+  footer.site h3,footer.site h4{color:#fff;margin:.2rem 0 .7rem;font-size:1rem}
+  footer.site p{margin:0 0 .5rem;font-size:.9rem;color:#a9c1d3}
+  footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+  footer.site a{color:#a9c1d3;font-size:.9rem}
+  footer.site a:hover{color:var(--accent)}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8ea9bd;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+  /* Author modal */
+  .modal{
+    position:fixed;inset:0;background:rgba(9,26,42,.6);display:none;place-items:center;z-index:300;padding:1rem;
+  }
+  .modal.open{display:grid}
+  .modal-box{background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.35);position:relative}
+  .modal-box h3{margin:0 0 .5rem;color:var(--brand)}
+  .modal-box p{font-size:.92rem;color:var(--ink-2);margin:.3rem 0}
+  .modal-close{position:absolute;right:12px;top:10px;border:0;background:none;font-size:1.4rem;line-height:1;cursor:pointer;color:var(--ink-2)}
+  .modal-close:hover{color:var(--accent)}
+
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;padding:2.8rem 0}
+    .hero-figure{max-width:560px}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .process{grid-template-columns:repeat(2,1fr)}
+    .band .grid-4{grid-template-columns:repeat(2,1fr);gap:1.4rem}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    nav.main{display:none}
+    .hamb{display:inline-block}
+    .nav-tools .btn-primary{display:none}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    .process{grid-template-columns:1fr}
+    .band .grid-4{grid-template-columns:1fr 1fr}
+    .news-item{grid-template-columns:1fr}
+    .news-date{justify-content:start;grid-auto-flow:column;width:max-content;padding:.4rem .8rem}
+    .foot-grid{grid-template-columns:1fr}
+    .hero-stats{grid-template-columns:repeat(3,1fr)}
+    section{padding:2.4rem 0}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap">
+    <div class="bar">
+      <a class="logo" href="#top" aria-label="精工厂首页">
+        <span class="mark" aria-hidden="true">精</span>精工厂
+      </a>
+      <nav class="main" aria-label="主导航">
+        <ul>
+          <li><a href="#about">关于精工厂</a></li>
+          <li><a href="#capability">加工能力</a></li>
+          <li><a href="#products">产品与服务</a></li>
+          <li><a href="#process">智造流程</a></li>
+          <li><a href="#news">行业资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </nav>
+      <div class="nav-tools">
+        <a class="btn btn-primary" href="#contact">预约验厂</a>
+        <button class="hamb" id="hambBtn" aria-expanded="false" aria-controls="mobileNav" aria-label="展开导航菜单">☰</button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="移动端导航">
+      <ul>
+        <li><a href="#about">关于精工厂</a></li>
+        <li><a href="#capability">加工能力</a></li>
+        <li><a href="#products">产品与服务</a></li>
+        <li><a href="#process">智造流程</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约验厂</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">精密制造 · 数字工厂 · 长期主义</span>
+        <h1 id="heroTitle">精工厂：把精密零部件加工做成一门可复制的工艺</h1>
+        <p class="lead">精工厂深耕精密零部件加工与智能制造，以 CNC 精加工、模具制造、自动化装配与在线检测为核心能力，为汽车、医疗器械、工业装备与消费电子客户交付稳定、可控、可追溯的批量零件。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看加工能力</a>
+          <a class="btn btn-ghost" href="#process">了解智造流程</a>
+        </div>
+        <div class="hero-stats" aria-label="精工厂关键数据">
+          <div><b>±0.005mm</b><span>稳定加工公差</span></div>
+          <div><b>32 条</b><span>数字化产线</span></div>
+          <div><b>15 年</b><span>精密制造经验</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=960&q=70" alt="精工厂数字化车间内的精密零部件加工产线" loading="eager" width="960" height="720">
+        <figcaption>精工厂恒温车间 · 数字化产线实时看板</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About Jinggongchang</span>
+        <h2 id="aboutTitle">关于精工厂：从一间加工车间走到智能制造工厂</h2>
+        <p>精工厂成立于 2011 年，起步于小型精密机加车间，如今已发展为集工艺研发、精密加工、装配检测于一体的智能制造工厂。我们相信，精密零部件的价值不只在于尺寸，更在于每一批次之间的一致性。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">◎</div>
+          <h3>以工艺为底座的工厂</h3>
+          <p>精工厂把工艺沉淀放在第一位：每一种材料、每一道工序都有对应的参数库与复核机制，让精密零部件加工不依赖个别老师傅的手感，而依赖被验证过的工艺路线。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">▤</div>
+          <h3>数据驱动的质量体系</h3>
+          <p>精工厂在关键工位部署在线测量与数据采集，尺寸数据实时回传，异常自动预警。质量不是终检挑出来的，而是在智造流程中被持续约束出来的。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">⇄</div>
+          <h3>与客户共同迭代</h3>
+          <p>从图纸评审到小批量试制，精工厂的工程团队会提前介入结构可制造性分析，帮助客户在设计阶段就降低加工难度与综合成本。</p>
+        </article>
+      </div>
+
+      <div class="grid-3" style="margin-top:1.2rem">
+        <article class="card">
+          <h3>恒温恒湿生产环境</h3>
+          <p>精工厂核心精加工区维持 20±1℃ 恒温环境，减少热变形对精密零部件尺寸的影响，为高精度加工提供稳定基础。</p>
+        </article>
+        <article class="card">
+          <h3>全流程可追溯</h3>
+          <p>每一批精密零部件均绑定工艺卡与检测记录，材料批号、设备编号、操作人员、检测结果可完整追溯，方便客户审核与质量复盘。</p>
+        </article>
+        <article class="card">
+          <h3>柔性交付能力</h3>
+          <p>精工厂支持从单件打样到中大批量生产的平滑过渡，产线排程系统会根据交期与工艺相似度自动组合订单，缩短等待时间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="capability" class="alt" aria-labelledby="capTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Capability</span>
+        <h2 id="capTitle">精工厂的加工能力与设备矩阵</h2>
+        <p>精密零部件加工的竞争力，来自设备、工艺与人的组合。精工厂围绕车、铣、磨、电火花与检测构建完整能力闭环，覆盖多类金属与非金属材料。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">⚙</div>
+          <h3>CNC 精密铣削</h3>
+          <p>五轴联动与高速加工中心组合，适合复杂曲面、薄壁件与多面加工。精工厂通过统一刀库与在线补偿，让精密零部件在多次装夹中保持一致基准。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">◍</div>
+          <h3>精密车削与走心加工</h3>
+          <p>针对轴类、套类与小型连接件，精工厂配置多台走心机与数控车床，适合不锈钢、铝合金、钛合金等材料的连续稳定加工。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">▦</div>
+          <h3>模具制造与注塑配套</h3>
+          <p>精工厂具备中型精密模具的设计与制造能力，从模流分析到试模验证形成闭环，帮助客户缩短产品从设计到量产的周期。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">⌁</div>
+          <h3>检测与质量验证</h3>
+          <p>三坐标测量、影像测量、粗糙度与硬度检测协同工作，精工厂为每一类精密零部件制定专属检测方案，确保数据真实可用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" aria-labelledby="prodTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Products &amp; Services</span>
+        <h2 id="prodTitle">精工厂的产品与服务方向</h2>
+        <p>以下为精工厂面向不同行业客户提供的精密零部件加工与配套服务，可按材料、工艺与批量进行筛选。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="prodSearch" placeholder="搜索产品名称、材料或工艺，例如：钛合金 / 模具" aria-label="搜索精工厂产品与服务">
+        <button class="btn btn-ghost" id="searchBtn" type="button">搜索</button>
+      </div>
+      <div class="filter-bar" role="group" aria-label="产品分类筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="cnc" type="button">CNC 加工</button>
+        <button class="chip" data-filter="mold" type="button">模具制造</button>
+        <button class="chip" data-filter="assembly" type="button">装配检测</button>
+      </div>
+
+      <div class="grid-3" id="prodGrid">
+        <article class="prod-card" data-cat="cnc">
+          <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=720&q=70" alt="精工厂CNC加工的铝合金精密结构件" loading="lazy" width="720" height="450">
+          <div class="prod-body">
+            <h3>铝合金精密结构件</h3>
+            <p>适用于工业设备与消费电子的轻量化结构件，精工厂通过高速铣削与去应力工艺控制变形，兼顾强度与外观质感。</p>
+            <div class="tags"><span class="tag">铝合金</span><span class="tag">五轴铣削</span><span class="tag">批量稳定</span></div>
+          </div>
+        </article>
+        <article class="prod-card" data-cat="cnc">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=720&q=70" alt="精工厂精密电子零部件与连接件加工样品" loading="lazy" width="720" height="450">
+          <div class="prod-body">
+            <h3>精密电子连接件</h3>
+            <p>小型化、高密度的连接与固定零件，精工厂以走心加工配合在线检测，保证细微特征尺寸的一致性。</p>
+            <div class="tags"><span class="tag">不锈钢</span><span class="tag">走心加工</span><span class="tag">高一致性</span></div>
+          </div>
+        </article>
+        <article class="prod-card" data-cat="mold">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=720&q=70" alt="精工厂模具制造车间的精密模具加工过程" loading="lazy" width="720" height="450">
+          <div class="prod-body">
+            <h3>精密注塑模具</h3>
+            <p>面向中小型精密零件的中高端模具方案，精工厂从模流分析到试模验证提供完整流程，缩短量产爬坡时间。</p>
+            <div class="tags"><span class="tag">模具钢</span><span class="tag">模流分析</span><span class="tag">试模验证</span></div>
+          </div>
+        </article>
+        <article class="prod-card" data-cat="assembly">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=720&q=70" alt="精工厂自动化装配与检测工位" loading="lazy" width="720" height="450">
+          <div class="prod-body">
+            <h3>自动化装配与检测</h3>
+            <p>精工厂为零部件客户提供装配、功能测试与包装一体化服务，减少多供应商协同带来的质量波动。</p>
+            <div class="tags"><span class="tag">装配</span><span class="tag">功能测试</span><span class="tag">包装交付</span></div>
+          </div>
+        </article>
+        <article class="prod-card" data-cat="cnc">
+          <img src="https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?auto=format&fit=crop&w=720&q=70" alt="精工厂加工的钛合金精密轴类零件" loading="lazy" width="720" height="450">
+          <div class="prod-body">
+            <h3>钛合金精密轴件</h3>
+            <p>面向医疗与高端装备的钛合金轴类零件，精工厂采用低速大扭矩切削策略与专用刀具方案，兼顾表面质量与效率。</p>
+            <div class="tags"><span class="tag">钛合金</span><span class="tag">精密车削</span><span class="tag">医疗装备</span></div>
+          </div>
+        </article>
+        <article class="prod-card" data-cat="mold">
+          <img src="https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=720&q=70" alt="精工厂模具零部件表面处理与抛光作业" loading="lazy" width="720" height="450">
+          <div class="prod-body">
+            <h3>模具零部件精加工</h3>
+            <p>模架、镶件与滑块等模具零部件的精加工服务，精工厂以统一基准与配合公差控制，提升模具装配顺畅度。</p>
+            <div class="tags"><span class="tag">镶件</span><span class="tag">配合公差</span><span class="tag">表面处理</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="prodEmpty">没有找到匹配的精密零部件加工服务，请尝试其他关键词。</p>
+
+      <div class="actions" aria-label="页面互动">
+        <button class="act" id="likeBtn" type="button">👍 点赞 <span id="likeCount">268</span></button>
+        <button class="act" id="favBtn" type="button">☆ 收藏</button>
+        <button class="act" id="copyBtn" type="button">🔗 复制链接</button>
+        <button class="act" id="shareBtn" type="button">📤 分享提示</button>
+        <button class="act" id="authorBtn" type="button">👤 工程师信息</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="alt" aria-labelledby="procTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Smart Manufacturing Flow</span>
+        <h2 id="procTitle">精工厂的智造流程：四步把图纸变成可量产的零件</h2>
+        <p>智能制造不是堆设备，而是让信息在流程中顺畅流动。精工厂用四个关键阶段，把客户需求稳定地转化为交付物。</p>
+      </div>
+      <div class="process">
+        <article class="step">
+          <h3>需求评审与工艺设计</h3>
+          <p>精工厂工程团队先对图纸与技术要求做可制造性评估，明确关键尺寸、材料与检测方式，输出工艺路线与风险清单。</p>
+        </article>
+        <article class="step">
+          <h3>打样验证与参数固化</h3>
+          <p>通过小批量试制验证刀具、夹具与切削参数，精工厂把验证通过的参数固化进工艺库，为批量生产建立稳定基准。</p>
+        </article>
+        <article class="step">
+          <h3>数字化批量生产</h3>
+          <p>产线按排程自动派工，设备数据实时上传，精工厂在关键工序设置巡检点，异常在发生初期就被拦截。</p>
+        </article>
+        <article class="step">
+          <h3>检测交付与复盘</h3>
+          <p>成品经全尺寸或抽样检测后包装出货，精工厂同步归档工艺与检测记录，并在项目结束后组织质量复盘。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="bandTitle">
+    <div class="wrap">
+      <div class="sec-head" style="max-width:none;text-align:center;margin:0 auto 1.8rem">
+        <h2 id="bandTitle" style="color:#fff">精工厂的关键数字</h2>
+        <p style="color:#cfe2ec">数据来自精工厂近年运营统计，用于呈现智能制造工厂的真实节拍与质量水位。</p>
+      </div>
+      <div class="grid-4">
+        <div><b>15 年</b><span>精密制造积累</span></div>
+        <div><b>260+</b><span>合作行业客户</span></div>
+        <div><b>98.6%</b><span>一次交检合格率</span></div>
+        <div><b>72 小时</b><span>常规样品响应</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Insights</span>
+        <h2 id="newsTitle">精工厂行业资讯与工艺观察</h2>
+        <p>围绕精密零部件加工与智能制造，精工厂持续记录一线观察与工艺经验，供客户与同行参考。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">2026<br>11 月</div>
+          <div>
+            <h3>精工厂完成第七批恒温车间数字化改造</h3>
+            <p>本次改造重点提升在线测量覆盖率，精密零部件在加工过程中的尺寸波动可被更早发现，质量数据回传延迟进一步降低。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026<br>10 月</div>
+          <div>
+            <h3>薄壁铝合金件变形控制的三个关键参数</h3>
+            <p>精工厂工艺团队总结了夹持方式、切削热与走刀路径对薄壁件变形的影响，形成可复用的工艺卡片，应用于多类精密零部件。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026<br>09 月</div>
+          <div>
+            <h3>精工厂与高校共建精密制造联合实验室</h3>
+            <p>联合实验室聚焦难加工材料与超精密表面质量，精工厂将一线产线数据引入研究，推动智能制造工艺向前延伸。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026<br>08 月</div>
+          <div>
+            <h3>从打样到批量：柔性排程如何缩短交期</h3>
+            <p>精工厂通过订单工艺相似度聚类与设备负荷预测，让中小批量精密零部件订单获得更平滑的排产节奏，减少等待与切换损耗。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于精工厂的常见问题</h2>
+        <p>以下问题来自客户在精密零部件加工合作前的常见咨询，精工厂按实际情况整理答复。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">精工厂能承接多大批量的精密零部件加工？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>精工厂支持从单件打样到中大批量生产，产线可依据订单工艺相似度进行组合排程，帮助客户平滑过渡到批量阶段。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">精密零部件的加工公差能做到多少？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规精密零部件稳定加工公差在 ±0.01mm 量级，特定工序与材料条件下精工厂可实现 ±0.005mm 的稳定控制，具体以工艺评审结论为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何保证批量生产的一致性？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>精工厂通过参数固化、在线测量、巡检机制与全流程追溯来控制一致性，关键尺寸数据实时回传，异常自动预警。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以到精工厂实地验厂吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。精工厂欢迎客户预约实地验厂，参观恒温精加工区、检测中心与装配产线，并可现场沟通工艺方案。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Contact</span>
+        <h2 id="contactTitle">与精工厂开启一次工艺对话</h2>
+        <p>无论是一张待评审的图纸，还是一个尚未成形的产品想法，精工厂的工程团队都愿意提前参与讨论。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>商务与工艺咨询</h3>
+          <p>服务热线：400-888-2026<br>邮箱：hello@jinggongchang.example.com<br>地址：江苏省苏州市工业园区精工大道 88 号</p>
+          <div class="actions">
+            <button class="act" id="reportBtn" type="button">⚑ 反馈问题</button>
+            <a class="act" href="mailto:hello@jinggongchang.example.com">✉ 发送邮件</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>验厂与样品申请</h3>
+          <p>精工厂每周安排固定验厂时段，样品申请请附上图纸、材料与数量要求，工程团队将在 72 小时内给出初步工艺反馈。</p>
+          <div class="actions">
+            <a class="act" href="#products">查看加工能力</a>
+            <a class="act" href="#process">了解智造流程</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site" aria-labelledby="footTitle">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3 id="footTitle">精工厂</h3>
+        <p>精工厂，专注精密零部件加工与智能制造的现代化工厂，以工艺沉淀与数字化产线为客户提供稳定的工业交付。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于精工厂</a></li>
+          <li><a href="#capability">加工能力</a></li>
+          <li><a href="#products">产品与服务</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>核心能力</h4>
+        <ul>
+          <li><a href="#capability">CNC 精密铣削</a></li>
+          <li><a href="#capability">精密车削加工</a></li>
+          <li><a href="#capability">模具制造</a></li>
+          <li><a href="#capability">检测与质量验证</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <p>服务热线：400-888-2026</p>
+        <p>邮箱：hello@jinggongchang.example.com</p>
+        <p>地址：江苏省苏州市工业园区精工大道 88 号</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 精工厂 · 精密零部件加工与智能制造工厂</span>
+      <span>页面内容与数据截至 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="authorClose" aria-label="关闭工程师信息">×</button>
+    <h3 id="authorModalTitle">精工厂工艺工程师团队</h3>
+    <p>页面内容由精工厂工艺工程部整理，团队成员长期负责精密零部件加工的工艺评审、参数固化与质量复盘。</p>
+    <p>如对某项加工能力或交期有疑问，欢迎通过商务热线与工程团队直接沟通。</p>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="reportClose" aria-label="关闭反馈弹窗">×</button>
+    <h3 id="reportModalTitle">反馈已收到</h3>
+    <p>感谢您对精工厂网站的关注。您反馈的问题已记录，工程团队会尽快核对并跟进。</p>
+    <p>也可直接致电 400-888-2026 与我们联系。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航
+  var hamb = document.getElementById('hambBtn');
+  var mobileNav = document.getElementById('mobileNav');
+  hamb.addEventListener('click', function(){
+    var open = mobileNav.classList.toggle('open');
+    hamb.setAttribute('aria-expanded', open ? 'true' : 'false');
+    hamb.textContent = open ? '✕' : '☰';
+  });
+  mobileNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mobileNav.classList.remove('open');
+      hamb.setAttribute('aria-expanded','false');
+      hamb.textContent = '☰';
+    });
+  });
+
+  // 产品筛选
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#prodGrid .prod-card');
+  var empty = document.getElementById('prodEmpty');
+  var currentFilter = 'all';
+  var currentSearch = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOK = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var text = card.textContent.toLowerCase();
+      var searchOK = currentSearch === '' || text.indexOf(currentSearch) !== -1;
+      var ok = catOK && searchOK;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    empty.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchInput = document.getElementById('prodSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    currentSearch = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(currentSearch !== ''){
+      var visible = 0;
+      cards.forEach(function(c){ if(c.style.display !== 'none') visible++; });
+      showToast(visible > 0 ? '已筛选出 ' + visible + ' 项相关服务' : '没有匹配的服务，请更换关键词');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ currentSearch=''; applyFilter(); }
+  });
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    showToast(liked ? '已点赞，感谢支持精工厂' : '已取消点赞');
+  });
+
+  // 收藏
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+    showToast(faved ? '已收藏精工厂页面' : '已取消收藏');
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('链接：' + url);
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('请复制页面链接分享给需要的朋友');
+  });
+
+  // 工程师信息弹窗
+  var authorModal = document.getElementById('authorModal');
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    authorModal.classList.add('open');
+  });
+  document.getElementById('authorClose').addEventListener('click', function(){
+    authorModal.classList.remove('open');
+  });
+  authorModal.addEventListener('click', function(e){
+    if(e.target === authorModal) authorModal.classList.remove('open');
+  });
+
+  // 反馈弹窗
+  var reportModal = document.getElementById('reportModal');
+  var reportBtn = document.getElementById('reportBtn');
+  if(reportBtn){
+    reportBtn.addEventListener('click', function(){
+      reportModal.classList.add('open');
+    });
+  }
+  document.getElementById('reportClose').addEventListener('click', function(){
+    reportModal.classList.remove('open');
+  });
+  reportModal.addEventListener('click', function(e){
+    if(e.target === reportModal) reportModal.classList.remove('open');
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // Esc 关闭弹窗
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      authorModal.classList.remove('open');
+      reportModal.classList.remove('open');
+    }
+  });
+})();
+</script>
+</body>
+</html>
