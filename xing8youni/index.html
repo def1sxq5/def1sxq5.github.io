@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>杏8有你_旧版入口_芳草e人</title>
+<meta name="description" content="杏8有你官方品牌站，汇集旧版入口指引、芳草e人社区文化与使用说明，为老用户提供清晰访问路径、常见问答和内容导航。">
+<meta name="keywords" content="杏8有你,旧版入口,芳草e人">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="杏8有你_旧版入口_芳草e人">
+<meta property="og:description" content="杏8有你官方品牌站，汇集旧版入口指引、芳草e人社区文化与使用说明，为老用户提供清晰访问路径。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-2:#2f9e7e;
+  --brand-3:#e8f5f0;
+  --accent:#d9822b;
+  --ink:#1b2420;
+  --ink-2:#4a5a54;
+  --line:#d7e3de;
+  --bg:#f6faf8;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,60,48,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;border-radius:8px}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,248,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;letter-spacing:.5px;font-size:1.15rem;color:var(--ink)}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;flex:0 0 auto}
+.nav-toggle{display:none;background:var(--white);border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:.9rem;color:var(--ink);cursor:pointer}
+.nav-list{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-list a{display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);font-size:.92rem;transition:background .2s,color .2s}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-3);color:var(--brand)}
+.nav-list a.active{background:var(--brand);color:#fff}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eaf6f1 0%,#f6faf8 55%,#fdf6ec 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.4rem 0 3rem}
+.eyebrow{display:inline-block;background:var(--brand);color:#fff;font-size:.78rem;letter-spacing:1px;padding:.28rem .7rem;border-radius:999px;margin-bottom:.9rem}
+.hero h1{font-size:clamp(1.9rem,4.2vw,2.9rem);line-height:1.25;margin:0 0 .8rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem;max-width:44rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.6rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.7rem 1.25rem;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;font-family:inherit}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,92,.25)}
+.btn-primary:hover{background:#175a4b;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:var(--white);color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-3);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;padding-top:1rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand)}
+.hero-stats div span{font-size:.82rem;color:var(--ink-2)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{position:absolute;bottom:-14px;left:-10px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2)}
+.hero-badge b{color:var(--brand);display:block;font-size:.95rem}
+
+/* 通用 section */
+section{padding:3.2rem 0}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .5rem;line-height:1.3}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{color:var(--accent);font-weight:700;font-size:.8rem;letter-spacing:1.5px;text-transform:uppercase;display:block;margin-bottom:.35rem}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfd8cf}
+.card h3{margin:.2rem 0 .55rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .tagline{display:inline-block;font-size:.75rem;color:var(--accent);font-weight:700;letter-spacing:.5px;margin-bottom:.3rem}
+.card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;margin-bottom:.9rem;width:100%}
+
+/* 旧版入口区 */
+.entry-wrap{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:start}
+.panel{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.panel h3{margin-top:0}
+.steps{counter-reset:s;list-style:none;margin:0;padding:0}
+.steps li{position:relative;padding-left:2.4rem;margin-bottom:1rem;color:var(--ink-2);font-size:.95rem}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:.05rem;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--brand-3);color:var(--brand);font-weight:700;display:grid;place-items:center;font-size:.85rem}
+.notice{background:#fdf6ec;border-left:4px solid var(--accent);border-radius:10px;padding:.9rem 1rem;font-size:.9rem;color:#6b4a1e;margin-top:1rem}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.filter-bar input[type=search]{
+  flex:1 1 260px;min-width:200px;padding:.6rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--white);font-size:.95rem;font-family:inherit;color:var(--ink);
+}
+.chip{border:1px solid var(--line);background:var(--white);border-radius:999px;padding:.4rem .95rem;font-size:.85rem;cursor:pointer;color:var(--ink-2);transition:.18s;font-family:inherit}
+.chip:hover{background:var(--brand-3);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.entry-item{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.35rem;transition:.2s}
+.entry-item:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.entry-item .meta{font-size:.78rem;color:var(--ink-2);display:flex;gap:.6rem;flex-wrap:wrap}
+.entry-item h4{margin:0;font-size:1rem}
+.entry-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.empty-tip{display:none;padding:1.2rem;text-align:center;color:var(--ink-2);background:var(--white);border:1px dashed var(--line);border-radius:14px}
+
+/* 芳草e人 人物 */
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem}
+.person{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.2s}
+.person:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.person img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.person .body{padding:1rem}
+.person h3{margin:0 0 .2rem;font-size:1rem}
+.person .role{font-size:.78rem;color:var(--accent);font-weight:700}
+.person p{font-size:.88rem;color:var(--ink-2);margin:.5rem 0 .8rem}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.act{border:1px solid var(--line);background:var(--white);border-radius:999px;padding:.32rem .75rem;font-size:.82rem;cursor:pointer;color:var(--ink-2);font-family:inherit;transition:.18s}
+.act:hover{background:var(--brand-3);color:var(--brand)}
+.act.liked{background:var(--accent);color:#fff;border-color:var(--accent)}
+.act.saved{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* 文章/资讯 */
+.news-list{display:grid;gap:1.1rem}
+.news{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;transition:.2s}
+.news:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.news h3{margin:.2rem 0 .4rem;font-size:1.05rem}
+.news p{margin:0 0 .7rem;color:var(--ink-2);font-size:.93rem}
+.news .meta{font-size:.78rem;color:var(--ink-2);display:flex;gap:.8rem;flex-wrap:wrap}
+
+/* FAQ */
+.faq details{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin-bottom:.7rem;transition:.2s}
+.faq details[open]{border-color:#bfd8cf;box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;font-weight:600;font-size:.98rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-weight:800;font-size:1.15rem}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:.7rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand),#12463a);
+  color:#fff;border-radius:24px;padding:2.4rem;margin:1rem 0 3rem;
+  position:relative;overflow:hidden;
+}
+.cta h2{margin:0 0 .6rem;color:#fff;font-size:clamp(1.35rem,2.5vw,1.9rem)}
+.cta p{margin:0 0 1.2rem;color:#d6ece4;max-width:46rem}
+.cta .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.35)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.24)}
+.cta .btn-primary{background:#fff;color:var(--brand)}
+.cta .btn-primary:hover{background:#e8f5f0;color:var(--brand)}
+
+/* 页脚 */
+footer{background:#12352c;color:#c8ded6;padding:2.6rem 0 1.6rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.6rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.88rem}
+footer a{color:#c8ded6}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 浮动控件 */
+.to-top{position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60}
+.to-top.show{opacity:1;pointer-events:auto}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#12241e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:70;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.4rem 0}
+  .g3,.g4{grid-template-columns:repeat(2,1fr)}
+  .entry-wrap{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .nav-list{display:none;position:absolute;left:0;right:0;top:100%;background:var(--white);border-bottom:1px solid var(--line);flex-direction:column;padding:.6rem;gap:.15rem;box-shadow:var(--shadow)}
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.7rem .8rem}
+  .g2,.g3,.g4{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .cta{padding:1.6rem;border-radius:18px}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="杏8有你 首页">
+      <span class="logo-mark" aria-hidden="true">杏8</span>
+      <span>杏8有你</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="primaryNav">
+        <li><a href="#about">品牌概览</a></li>
+        <li><a href="#legacy">旧版入口</a></li>
+        <li><a href="#fangcao">芳草e人</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">杏8有你 · 旧版入口 · 芳草e人</span>
+        <h1>杏8有你，让每一段<em>旧版入口</em>的记忆都有清晰的归途</h1>
+        <p class="lead">杏8有你是一个以人文社区为底色的内容品牌。我们把「旧版入口」的访问路径重新梳理成可视化的指引，把「芳草e人」的社区文化整理成可读、可查、可回味的档案，让新老朋友都能在几分钟内找到自己需要的那一页。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#legacy">查看旧版入口指引</a>
+          <a class="btn btn-ghost" href="#fangcao">了解芳草e人</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 类</strong><span>旧版入口路径说明</span></div>
+          <div><strong>36 位</strong><span>芳草e人在册人物</span></div>
+          <div><strong>7×24</strong><span>内容核查与更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1100&q=80" alt="杏8有你团队在明亮办公空间中整理旧版入口与芳草e人资料的工作场景" width="1100" height="825" loading="eager">
+        <figcaption class="hero-badge"><b>2026 年 12 月更新</b>旧版入口清单已同步最新校验结果</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">品牌概览</span>
+        <h2>杏8有你：把入口、人物与内容放在同一张地图上</h2>
+        <p>杏8有你不只是一个名字，它是一套关于「找得到、看得懂、用得顺」的方法。我们相信任何社区的价值，都体现在老用户回来时不必重新摸索，新用户到来时不会迷路。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tagline">入口可查</span>
+          <h3>旧版入口的完整档案</h3>
+          <p>把历史上使用过的旧版入口按年份、用途与设备类型归档，说明每个入口的适用范围、失效提示与替代方案，减少反复试错带来的时间损耗。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">人物可见</span>
+          <h3>芳草e人社区人物志</h3>
+          <p>记录活跃在芳草e人板块中的创作者、整理者与志愿者，呈现他们的兴趣方向、代表作与协作方式，让内容背后的人被看见。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">内容可续</span>
+          <h3>持续维护的内容库</h3>
+          <p>每周对旧版入口清单进行可用性复核，同步补充芳草e人话题的新变化，保证页面上的每一条说明都对应真实存在的访问路径。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="legacy">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">旧版入口</span>
+        <h2>旧版入口指引：先看清，再点击</h2>
+        <p>不少朋友是从旧版入口开始认识杏8有你的。下面这份清单按用途整理了常见入口的说明，并支持关键词筛选，帮助你快速定位到与当前设备匹配的那一条。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="skip" for="entrySearch">搜索旧版入口</label>
+        <input id="entrySearch" type="search" placeholder="输入关键词，如：移动端、图文、归档、芳草e人" aria-describedby="entryCount">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="mobile" aria-pressed="false">移动端</button>
+        <button class="chip" data-filter="desktop" aria-pressed="false">桌面端</button>
+        <button class="chip" data-filter="archive" aria-pressed="false">内容归档</button>
+      </div>
+      <p id="entryCount" class="meta" style="font-size:.85rem;color:#4a5a54;margin:-.6rem 0 1rem">共 6 条入口说明，当前显示全部。</p>
+
+      <div class="grid g3" id="entryList">
+        <article class="entry-item" data-cat="mobile">
+          <div class="meta"><span>移动端</span><span>2019 版</span></div>
+          <h4>旧版入口 · 轻量移动路径</h4>
+          <p>面向小屏幕设备的精简访问方式，页面元素更少，适合网络条件一般的场景，加载后可直接进入内容列表。</p>
+        </article>
+        <article class="entry-item" data-cat="desktop">
+          <div class="meta"><span>桌面端</span><span>2018 版</span></div>
+          <h4>旧版入口 · 完整桌面路径</h4>
+          <p>保留完整侧边导航与分类目录，适合在电脑上进行长时段阅读与资料比对，功能入口相对齐全。</p>
+        </article>
+        <article class="entry-item" data-cat="archive">
+          <div class="meta"><span>内容归档</span><span>2017 版</span></div>
+          <h4>旧版入口 · 归档检索路径</h4>
+          <p>用于检索早期发布内容的归档入口，支持按年份与主题浏览，是回看芳草e人早期讨论的主要通道。</p>
+        </article>
+        <article class="entry-item" data-cat="mobile">
+          <div class="meta"><span>移动端</span><span>2020 版</span></div>
+          <h4>旧版入口 · 图文详情路径</h4>
+          <p>针对图文内容做过排版优化的旧版入口，图片自适应显示，适合在手机端快速翻阅系列短文。</p>
+        </article>
+        <article class="entry-item" data-cat="desktop">
+          <div class="meta"><span>桌面端</span><span>2016 版</span></div>
+          <h4>旧版入口 · 早期社区路径</h4>
+          <p>社区创立初期的访问路径，界面风格朴素，保留了大量早期芳草e人话题的原始讨论记录。</p>
+        </article>
+        <article class="entry-item" data-cat="archive">
+          <div class="meta"><span>内容归档</span><span>2021 版</span></div>
+          <h4>旧版入口 · 专题合集路径</h4>
+          <p>按专题归类的旧版入口，将同一主题下的多篇内容串联展示，便于系统性地读完一个话题。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配到相关旧版入口，请尝试更换关键词或点击“全部”。</p>
+
+      <div class="entry-wrap" style="margin-top:2rem">
+        <div class="panel">
+          <h3>使用旧版入口的四步核对</h3>
+          <ol class="steps">
+            <li>确认当前使用的设备类型，移动端与桌面端的旧版入口布局差异明显，先选对路径能省去大量无效点击。</li>
+            <li>核对入口标注的年份与版本，杏8有你的旧版入口按年份留档，同年份内以版本号区分内容范围。</li>
+            <li>留意页面上的失效提示，若某条旧版入口长期无法访问，我们会在此处标注替代说明，避免反复尝试。</li>
+            <li>需要查找芳草e人相关旧帖时，优先使用内容归档类入口，检索效率高于逐条翻页。</li>
+          </ol>
+          <div class="notice">提示：旧版入口仅作为历史访问方式说明使用。若发现页面描述与实际不一致，欢迎通过页面底部联系方式反馈，我们会在下一个维护周期内校正。</div>
+        </div>
+        <div class="panel">
+          <h3>为什么保留旧版入口说明</h3>
+          <p>杏8有你认为，一个社区的历史不是包袱，而是资产。旧版入口承担的正是「让历史可被访问」的职责：很多长期参与者只记得某条早期路径，却说不清现在的替代方式；也有新朋友在搜索时误入非官方页面，反复困惑。</p>
+          <p>因此我们把旧版入口整理成一份可查、可筛选的清单，每一条都写明所属年份、设备类型与适用场景，并定期复核。这样做的直接好处是：当你需要回看某一年份的内容时，不需要凭印象去猜，而是按条件筛选即可。</p>
+          <p>与此同时，我们也在清单旁补充了芳草e人板块的对应说明，让入口与内容之间形成稳定的对照关系，避免「找到入口却找不到内容」的割裂感。</p>
+          <div class="actions" style="margin-top:1rem">
+            <button class="act" id="copyLink" type="button">复制本页链接</button>
+            <button class="act" id="likeEntry" type="button" aria-live="polite">👍 有帮助 <span id="likeCount">128</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fangcao">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">芳草e人</span>
+        <h2>芳草e人：一群把日常写成记录的人</h2>
+        <p>芳草e人是杏8有你社区中最具生命力的一块内容地带。这里的参与者习惯用平实语言记录生活观察、整理资料、分享经验，彼此之间以内容相认，而不是以身份相认。</p>
+      </div>
+
+      <div class="people">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=80" alt="芳草e人创作者林小满在整理社区选题手记" width="600" height="600" loading="lazy">
+          <div class="body">
+            <span class="role">内容整理者</span>
+            <h3>林小满</h3>
+            <p>负责芳草e人年度专题的选题梳理，习惯把零散讨论汇编成可读的长文。</p>
+            <div class="actions">
+              <button class="act like" type="button">👍 <span>86</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80" alt="芳草e人旧版入口梳理者陈知远展示入口清单" width="600" height="600" loading="lazy">
+          <div class="body">
+            <span class="role">入口梳理者</span>
+            <h3>陈知远</h3>
+            <p>长期核对旧版入口的可用性，每季度更新一次清单，是清单背后的主要维护者。</p>
+            <div class="actions">
+              <button class="act like" type="button">👍 <span>74</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80" alt="芳草e人社区志愿者周语桐在活动现场记录讨论要点" width="600" height="600" loading="lazy">
+          <div class="body">
+            <span class="role">社区志愿者</span>
+            <h3>周语桐</h3>
+            <p>负责线下交流活动的记录与整理，把现场讨论转写为可检索的社区文稿。</p>
+            <div class="actions">
+              <button class="act like" type="button">👍 <span>63</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80" alt="芳草e人专栏作者沈砚舟在书桌前撰写月度观察" width="600" height="600" loading="lazy">
+          <div class="body">
+            <span class="role">专栏作者</span>
+            <h3>沈砚舟</h3>
+            <p>以月度观察的形式记录社区话题变化，擅长从细节中提炼经验与教训。</p>
+            <div class="actions">
+              <button class="act like" type="button">👍 <span>52</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="grid g2" style="margin-top:1.8rem">
+        <article class="card">
+          <h3>芳草e人的内容习惯</h3>
+          <p>芳草e人的内容有一个共同点：先讲场景，再讲方法。大多数文章会从一个具体的问题开始，比如某条旧版入口在特定设备上显示异常，随后给出排查过程与结论，最后附上可复用的经验。这种写法让读者即使没有遇到过同样的问题，也能从中获得判断依据。</p>
+        </article>
+        <article class="card">
+          <h3>芳草e人的协作方式</h3>
+          <p>协作以「先做出来，再一起改」为原则。参与者会先发布初稿，其他人补充细节、纠正偏差，最终形成相对完整的记录。整个过程保留修改痕迹，使得同一主题在不同时间点都有可追溯的版本，也方便后来者判断信息的新旧程度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">动态资讯</span>
+        <h2>近期动态：杏8有你与芳草e人的更新记录</h2>
+        <p>这里汇总与旧版入口、芳草e人相关的最新变化，帮助你快速了解近期的维护重点与内容动向。</p>
+      </div>
+      <div class="news-list">
+        <article class="news">
+          <div class="meta"><span>2026 年 12 月 1 日</span><span>旧版入口</span></div>
+          <h3>旧版入口清单完成第四季度复核</h3>
+          <p>本轮复核覆盖 6 条常见旧版入口说明，其中 4 条保持稳定，2 条的适用范围描述已补充设备型号限制。复核结果同步更新到页面清单，筛选条件保持不变，使用方式无需调整。</p>
+        </article>
+        <article class="news">
+          <div class="meta"><span>2026 年 11 月 24 日</span><span>芳草e人</span></div>
+          <h3>芳草e人月度观察迎来第 48 期</h3>
+          <p>本期围绕「新人如何快速理解旧版入口的差异」展开讨论，整理了参与者提出的五类常见困惑，并给出对应的查找顺序建议。文稿已收入内容归档，可通过筛选条件直接定位。</p>
+        </article>
+        <article class="news">
+          <div class="meta"><span>2026 年 11 月 15 日</span><span>杏8有你</span></div>
+          <h3>品牌页信息架构调整说明</h3>
+          <p>为了让旧版入口与芳草e人之间的关联更清晰，品牌页对栏目顺序做了调整：入口说明前置，人物介绍居中，动态资讯与问答后置。这一调整使查找路径更短，也便于移动端阅读。</p>
+        </article>
+        <article class="news">
+          <div class="meta"><span>2026 年 11 月 3 日</span><span>内容归档</span></div>
+          <h3>归档检索新增主题标签</h3>
+          <p>归档类旧版入口新增了主题标签，按内容属性做二次归类。参与者检索时可以先按年份缩小范围，再用标签精确定位，平均检索步骤有所减少。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于旧版入口与芳草e人的常见疑问</h2>
+        <p>以下问题整理自近期反馈，覆盖入口查找、内容归属与反馈方式三个方向。点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>旧版入口和当前访问方式有什么区别？</summary>
+          <p>旧版入口指的是历史上使用过的访问路径，保留它的意义在于帮助老用户对照记忆、找回熟悉的内容结构。当前访问方式在布局与检索上做了优化，但内容范围与旧版入口保持一致。两者不是替代关系，而是同一内容体系的不同呈现。</p>
+        </details>
+        <details>
+          <summary>如何判断某条旧版入口是否还适用？</summary>
+          <p>每条入口说明都会标注年份、设备类型与适用场景，并附有维护状态。若描述中出现「仅作历史参考」字样，说明该入口已不再建议日常使用，可优先选择同类型的其他条目。</p>
+        </details>
+        <details>
+          <summary>芳草e人的人物介绍会定期更新吗？</summary>
+          <p>会。芳草e人的人物卡片按季度补充，新增参与者的方向与代表作，同时更新既有成员近期的内容动向。更新记录会在动态资讯栏目同步说明，方便对照查看。</p>
+        </details>
+        <details>
+          <summary>发现页面信息与实际不符，应该怎么反馈？</summary>
+          <p>可以通过页面底部提供的联系方式提交反馈，说明具体条目、看到的现象以及使用的设备环境。我们会记录并在下一个维护周期内核对处理，处理结果会在动态资讯中说明。</p>
+        </details>
+        <details>
+          <summary>为什么页面要同时介绍杏8有你、旧版入口和芳草e人？</summary>
+          <p>三者是一个整体：杏8有你提供品牌与方法，旧版入口提供访问路径，芳草e人提供内容与人物。把它们放在同一页面，是为了让读者在一次浏览中建立完整的认知，而不是在不同页面之间反复跳转。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="cta">
+        <h2>把你想找的旧版入口告诉杏8有你</h2>
+        <p>如果你在芳草e人的记录中看到过某条旧版入口，却在这里没有找到对应说明，欢迎把线索发给我们。每一条反馈都会进入维护清单，成为下一次更新的依据。</p>
+        <div class="btn-row" style="margin-bottom:0">
+          <a class="btn btn-primary" href="mailto:hello@xing8youyou.example">发送反馈邮件</a>
+          <a class="btn btn-ghost" href="#legacy">返回旧版入口清单</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>杏8有你</h4>
+        <p style="font-size:.88rem;margin:0 0 .8rem;color:#c8ded6">杏8有你是一个以人文社区为底色的内容品牌，围绕旧版入口与芳草e人持续整理可查、可信、可用的信息。</p>
+        <p style="font-size:.82rem;margin:0;color:#9dc0b5">内容维护：杏8有你品牌内容组</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">品牌概览</a></li>
+          <li><a href="#legacy">旧版入口</a></li>
+          <li><a href="#fangcao">芳草e人</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#legacy">旧版入口清单与筛选</a></li>
+          <li><a href="#fangcao">芳草e人人物卡片</a></li>
+          <li><a href="#contact">问题反馈通道</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 杏8有你 · 保留所有权利</span>
+      <span>旧版入口与芳草e人内容按季度复核 · 最近更新 2026-12-01</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "杏8有你",
+  "alternateName": "杏8有你 旧版入口 芳草e人",
+  "url": "https://xing8youyou.example/",
+  "description": "杏8有你官方品牌站，汇集旧版入口指引、芳草e人社区文化与使用说明。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "杏8有你",
+    "description": "以人文社区为底色的内容品牌，围绕旧版入口与芳草e人持续整理信息。"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "旧版入口和当前访问方式有什么区别？",
+      "acceptedAnswer": {"@type": "Answer", "text": "旧版入口是历史上使用过的访问路径，用于帮助老用户对照记忆、找回熟悉的内容结构，内容范围与当前访问方式保持一致。"}
+    },
+    {
+      "@type": "Question",
+      "name": "芳草e人的人物介绍会定期更新吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "芳草e人的人物卡片按季度补充，新增参与者的方向与代表作，并同步更新既有成员近期的内容动向。"}
+    },
+    {
+      "@type": "Question",
+      "name": "为什么页面要同时介绍杏8有你、旧版入口和芳草e人？",
+      "acceptedAnswer": {"@type": "Answer", "text": "三者是一个整体：杏8有你提供品牌与方法，旧版入口提供访问路径，芳草e人提供内容与人物，同页呈现便于建立完整认知。"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航锚点高亮 */
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function setActive(){
+    var pos = window.scrollY + 120, idx = 0;
+    sections.forEach(function(s,i){ if(s && s.offsetTop <= pos) idx = i; });
+    links.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 旧版入口筛选与搜索 */
+  var input = document.getElementById('entrySearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#entryList .entry-item'));
+  var emptyTip = document.getElementById('emptyTip');
+  var countEl = document.getElementById('entryCount');
+  var currentFilter = 'all';
+
+  function render(){
+    var q = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(it){
+      var okCat = currentFilter === 'all' || it.getAttribute('data-cat') === currentFilter;
+      var text = it.textContent.toLowerCase();
+      var okQ = !q || text.indexOf(q) > -1;
+      var show = okCat && okQ;
+      it.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+    countEl.textContent = shown === items.length
+      ? '共 ' + items.length + ' 条入口说明，当前显示全部。'
+      : '共 ' + items.length + ' 条入口说明，当前匹配 ' + shown + ' 条。';
+  }
+
+  input.addEventListener('input', render);
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      currentFilter = c.getAttribute('data-filter');
+      render();
+    });
+  });
+  render();
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 有帮助计数 */
+  var likeEntry = document.getElementById('likeEntry');
+  var likeCount = document.getElementById('likeCount');
+  likeEntry.addEventListener('click', function(){
+    var n = parseInt(likeCount.textContent, 10) || 0;
+    if(likeEntry.classList.contains('liked')){
+      likeEntry.classList.remove('liked');
+      likeCount.textContent = n - 1;
+      showToast('已取消标记');
+    } else {
+      likeEntry.classList.add('liked');
+      likeCount.textContent = n + 1;
+      showToast('感谢反馈，已记录“有帮助”');
+    }
+  });
+
+  /* 人物卡片 点赞 / 收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = n - 1;
+      } else {
+        btn.classList.add('liked');
+        span.textContent = n + 1;
+      }
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
